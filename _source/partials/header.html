@@ -1,0 +1,50 @@
+<header class="nav" id="nav">
+  <div class="nav__bar glass">
+    <a class="brand" href="{{root}}" aria-label="Yasin-ul-Quran Welfare Trust, home">
+      <img src="{{root}}assets/img/logo-gold.png" alt="" width="40" height="49">
+      <span class="brand__name"><b>Yasin-ul-Quran</b><small>Welfare Trust · Est. 1998</small></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="{{root}}about/" data-nav="about">About</a></li>
+      <li class="has-menu">
+        <button type="button" aria-haspopup="true" data-nav="causes">Our work <svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="dropdown glass" role="menu">
+          <a href="{{root}}madaris/" role="menuitem"><span class="ico"><svg><use href="#i-book"/></svg></span><span><b>Madaris</b><small>Run a madrasa in your name, Rs 20,000 a month</small></span></a>
+          <a href="{{root}}masajid/" role="menuitem"><span class="ico"><svg><use href="#i-dome"/></svg></span><span><b>Masajid</b><small>204 built, repaired or supported across Pakistan</small></span></a>
+          <a href="{{root}}water-projects/" role="menuitem"><span class="ico"><svg><use href="#i-drop"/></svg></span><span><b>Water in Tharparkar</b><small>A solar well for a village, Rs 295,000</small></span></a>
+          <a href="{{root}}qurbani/" role="menuitem"><span class="ico"><svg><use href="#i-moon"/></svg></span><span><b>Waqf Qurbani</b><small>Shares from Rs 9,999 in Chitral &amp; Thar</small></span></a>
+          <a class="wide" href="{{root}}ramadan-course/" role="menuitem" data-nav="ramadan"><span class="ico"><svg><use href="#i-lantern"/></svg></span><span><b>Ramadan Dawra-e-Tafseer &amp; I’tikaf</b><small>30 days of tafseer, Seerah and I’tikaf · admissions open</small></span></a>
+        </div>
+      </li>
+      <li><a href="{{root}}reports/" data-nav="reports">Transparency</a></li>
+      <li><a href="{{root}}gallery/" data-nav="gallery">Gallery</a></li>
+      <li><a href="{{root}}contact-us/" data-nav="contact">Contact</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a class="lang-link" href="{{alt}}" lang="ur" hreflang="ur" aria-label="اردو میں پڑھیں">اردو</a>
+      <a class="btn btn--gold btn--sm" href="{{root}}donation/" data-nav="donate">Donate <span class="chip"><svg><use href="#i-arrow"/></svg></span></a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Mobile">
+  <ul>
+    <li><a href="{{root}}">Home <small>01</small></a></li>
+    <li><a href="{{root}}about/">About the Trust <small>02</small></a></li>
+    <li class="sub"><a href="{{root}}madaris/">Madaris</a></li>
+    <li class="sub"><a href="{{root}}masajid/">Masajid</a></li>
+    <li class="sub"><a href="{{root}}water-projects/">Water in Tharparkar</a></li>
+    <li class="sub"><a href="{{root}}qurbani/">Waqf Qurbani</a></li>
+    <li class="sub"><a href="{{root}}ramadan-course/">Ramadan course</a></li>
+    <li><a href="{{root}}reports/">Transparency <small>03</small></a></li>
+    <li><a href="{{root}}gallery/">Gallery <small>04</small></a></li>
+    <li><a href="{{root}}library/">Library <small>05</small></a></li>
+    <li><a href="{{root}}careers/">Careers <small>06</small></a></li>
+    <li><a href="{{root}}contact-us/">Contact <small>07</small></a></li>
+  </ul>
+  <div class="mmenu__foot">
+    <a class="btn btn--gold" href="{{root}}donation/">Donate now <span class="chip"><svg><use href="#i-arrow"/></svg></span></a>
+    <a class="btn btn--glass btn--plain" href="tel:+923422211551">Call 0342 221 1551</a>
+  </div>
+  {{> socials}}
+</nav>

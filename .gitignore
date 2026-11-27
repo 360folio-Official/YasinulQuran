@@ -1,0 +1,11 @@
+# raw downloads and working frames (large, not needed to build or serve)
+_source/media/
+_source/frames/
+_source/contact.jpg
+_source/thar.jpg
+_source/frames.jpg
+# client preview packages
+*.zip
+# local tooling
+.claude/
+__pycache__/

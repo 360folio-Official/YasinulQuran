@@ -1,0 +1,51 @@
+<header class="nav" id="nav">
+  <div class="nav__bar glass">
+    <a class="brand" href="{{root}}ur/" aria-label="یٰسین القرآن ویلفیئر ٹرسٹ، سرورق">
+      <img src="{{root}}assets/img/logo-gold.png" alt="" width="40" height="49">
+      <span class="brand__name"><b>یٰسین القرآن</b><small>ویلفیئر ٹرسٹ · قیام 1998</small></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="{{root}}ur/about/" data-nav="about">تعارف</a></li>
+      <li class="has-menu">
+        <button type="button" aria-haspopup="true" data-nav="causes">ہمارا کام <svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="dropdown glass" role="menu">
+          <a href="{{root}}ur/madaris/" role="menuitem"><span class="ico"><svg><use href="#i-book"/></svg></span><span><b>مدارس</b><small>اپنے نام سے مدرسہ چلائیں، 20,000 روپے ماہانہ</small></span></a>
+          <a href="{{root}}ur/masajid/" role="menuitem"><span class="ico"><svg><use href="#i-dome"/></svg></span><span><b>مساجد</b><small>پاکستان بھر میں 204 مساجد کی تعمیر و معاونت</small></span></a>
+          <a href="{{root}}ur/water-projects/" role="menuitem"><span class="ico"><svg><use href="#i-drop"/></svg></span><span><b>تھرپارکر میں پانی</b><small>ایک گاؤں کے لیے شمسی کنواں، 295,000 روپے</small></span></a>
+          <a href="{{root}}ur/qurbani/" role="menuitem"><span class="ico"><svg><use href="#i-moon"/></svg></span><span><b>وقف قربانی</b><small>چترال اور تھر میں حصہ 9,999 روپے سے</small></span></a>
+          <a class="wide" href="{{root}}ur/ramadan-course/" role="menuitem" data-nav="ramadan"><span class="ico"><svg><use href="#i-lantern"/></svg></span><span><b>رمضان: دورۂ تفسیرِ قرآن اور اعتکاف</b><small>30 دن کی تفسیر، سیرت اور اعتکاف · داخلے جاری ہیں</small></span></a>
+        </div>
+      </li>
+      <li><a href="{{root}}ur/reports/" data-nav="reports">شفافیت</a></li>
+      <li><a href="{{root}}ur/gallery/" data-nav="gallery">گیلری</a></li>
+      <li><a href="{{root}}ur/contact-us/" data-nav="contact">رابطہ</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a class="lang-link" href="{{alt}}" lang="en" hreflang="en" aria-label="Read in English">EN</a>
+      <a class="btn btn--gold btn--sm" href="{{root}}ur/donation/" data-nav="donate">عطیہ کریں <span class="chip"><svg><use href="#i-arrow"/></svg></span></a>
+      <button class="burger" type="button" aria-label="مینو کھولیں" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="موبائل مینو">
+  <ul>
+    <li><a href="{{root}}ur/">سرورق <small>01</small></a></li>
+    <li><a href="{{root}}ur/about/">ٹرسٹ کا تعارف <small>02</small></a></li>
+    <li class="sub"><a href="{{root}}ur/madaris/">مدارس</a></li>
+    <li class="sub"><a href="{{root}}ur/masajid/">مساجد</a></li>
+    <li class="sub"><a href="{{root}}ur/water-projects/">تھرپارکر میں پانی</a></li>
+    <li class="sub"><a href="{{root}}ur/qurbani/">وقف قربانی</a></li>
+    <li class="sub"><a href="{{root}}ur/ramadan-course/">رمضان کورس</a></li>
+    <li><a href="{{root}}ur/reports/">شفافیت <small>03</small></a></li>
+    <li><a href="{{root}}ur/gallery/">گیلری <small>04</small></a></li>
+    <li><a href="{{root}}ur/library/">کتب خانہ <small>05</small></a></li>
+    <li><a href="{{root}}ur/careers/">ملازمتیں <small>06</small></a></li>
+    <li><a href="{{root}}ur/contact-us/">رابطہ <small>07</small></a></li>
+    <li><a href="{{alt}}" lang="en">English <small>EN</small></a></li>
+  </ul>
+  <div class="mmenu__foot">
+    <a class="btn btn--gold" href="{{root}}ur/donation/">ابھی عطیہ کریں <span class="chip"><svg><use href="#i-arrow"/></svg></span></a>
+    <a class="btn btn--glass btn--plain" href="tel:+923422211551">کال کریں: <span class="ltr">0342 221 1551</span></a>
+  </div>
+  {{> socials}}
+</nav>
