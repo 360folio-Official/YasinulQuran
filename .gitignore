@@ -15,3 +15,7 @@ __pycache__/
 
 # raw client photo drops (optimised copies live in assets/photos)
 /New images/
+
+# raw client document drops (converted copies are committed)
+/assets/docs/*.jpeg
+/assets/docs/*.jpg

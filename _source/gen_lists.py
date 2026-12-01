@@ -63,6 +63,10 @@ DOCS = [
         ("pdf:tasdeeq-manba-ul-uloom", "Manba-ul-Uloom", "Tasdeeq · PDF", "منبع العلوم", "تصدیق · پی ڈی ایف"),
         ("pdf:tasdeeq-faiz-ul-uloom-kohistan", "Faiz-ul-Uloom, Kohistan", "Tasdeeq · PDF", "فیض العلوم، کوہستان", "تصدیق · پی ڈی ایف"),
         ("pdf:tasdeeq-anwar-al-madinah", "Anwar-al-Madinah", "Tasdeeq · PDF", "انوار المدینہ", "تصدیق · پی ڈی ایف"),
+        ("tasdeeq-mufti-gul-aziz-2026", "Mufti Gul Aziz", "Khateeb, Jamia Masjid Maryam · 2026", "مفتی گل عزیز", "خطیب جامع مسجد مریم · 2026"),
+        ("tasdeeq-darul-uloom-al-irfan-kesu", "Darul Uloom al-Irfan", "Kesu, Lower Chitral · 2026", "دارالعلوم العرفان", "کیسو، لوئر چترال · 2026"),
+        ("pdf:tasdeeq-tadrees-ul-quran-drosh", "Madrasa Tadrees-ul-Quran wal-Sunnah", "Drosh, Chitral · PDF", "مدرسہ تدریس القرآن والسنۃ", "دروش، چترال · پی ڈی ایف"),
+        ("pdf:tasdeeq-faiz-ul-uloom-kohistan-2025", "Faiz-ul-Uloom, Kohistan", "Qurbani letter · PDF, 2 pages", "فیض العلوم، کوہستان", "قربانی کا تصدیق نامہ · پی ڈی ایف، 2 صفحات"),
     ]),
 ]
 
@@ -78,7 +82,7 @@ T = {
         <p>Approved as a non-profit organisation under sub-clause (c) of clause (36) of section 2 of the Income Tax Ordinance 2001, read with Rules 212 and 220 of the Income Tax Rules 2002. <strong>NTN 6571109.</strong></p>
         <p>Latest audit (2025–26): <strong>Ammar Junaid &amp; Co., Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed. Chartered accountant: Ammar Junaid.</p>
         <p><a class="link-arrow" href="{{root}}about/#trustees">Meet the trustees <svg><use href="#i-arrow"/></svg></a></p>""",
-        "gal_meta": "slug: gallery/\ntitle: Gallery · Masajid, Madaris, Qurbani & Tharparkar · Yaseen ul Quraan Welfare Trust\ndescription: Photographs from the field: masajid rising in Chitral, madaris, Waqf Qurbani across nine regions and solar water wells in Tharparkar.",
+        "gal_meta": "slug: gallery/\ntitle: Gallery · Masajid, Madaris, Qurbani & Tharparkar · Yaseen ul Quraan Welfare Trust\ndescription: Photographs from the field: masajid rising in Chitral, madaris, Waqf Qurbani in Chitral, Dir, Kohistan and Tharparkar and solar water wells in Tharparkar.",
         "gal_crumb": "Gallery", "gal_h1": ("From the field,", "unfiltered."),
         "gal_lede": "Taken by our volunteers and teams on the ground, from 2020 to today.",
         "gal_aside": ("Photographs", "and counting"), "filter_photos": "Filter photos",
@@ -97,7 +101,7 @@ T = {
         <p>انکم ٹیکس آرڈیننس 2001 کی دفعہ 2 کی شق (36) کی ذیلی شق (c)، اور انکم ٹیکس رولز 2002 کے قواعد 212 اور 220 کے تحت غیر منافع بخش ادارے کے طور پر منظور شدہ۔ <strong>این ٹی این 6571109۔</strong></p>
         <p>تازہ ترین آڈٹ (26-2025): <strong>عمار جنید اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد۔ چارٹرڈ اکاؤنٹنٹ: عمار جنید۔</p>
         <p><a class="link-arrow" href="{{root}}ur/about/#trustees">ٹرسٹیز سے ملیں <svg><use href="#i-arrow"/></svg></a></p>""",
-        "gal_meta": "slug: gallery/\ntitle: گیلری · مساجد، مدارس، قربانی اور تھرپارکر · یٰسین القرآن ویلفیئر ٹرسٹ\ndescription: میدانِ عمل کی تصاویر: چترال میں اٹھتی مساجد، مدارس، نو مقامات پر وقف قربانی اور تھرپارکر کے شمسی کنویں۔",
+        "gal_meta": "slug: gallery/\ntitle: گیلری · مساجد، مدارس، قربانی اور تھرپارکر · یٰسین القرآن ویلفیئر ٹرسٹ\ndescription: میدانِ عمل کی تصاویر: چترال میں اٹھتی مساجد، مدارس، چترال، دیر، کوہستان اور تھرپارکر میں وقف قربانی اور تھرپارکر کے شمسی کنویں۔",
         "gal_crumb": "گیلری", "gal_h1": ("میدانِ عمل سے،", "بغیر کسی آرائش کے۔"),
         "gal_lede": "ہمارے رضاکاروں اور ٹیموں کی کھینچی ہوئی تصاویر، 2020 سے آج تک۔",
         "gal_aside": ("تصاویر", "اور اضافہ جاری ہے"), "filter_photos": "تصاویر کی چھانٹی",

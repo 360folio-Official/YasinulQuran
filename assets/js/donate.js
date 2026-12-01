@@ -5,7 +5,7 @@
   var form = document.getElementById('picker'); if (!form) return;
   var $ = function (s) { return document.querySelector(s); };
   var UR = document.documentElement.lang === 'ur';
-  var PRICES = { zakat: 0, teacher: 20000, alim: 30000, student: 9000, masjid: 0, water: 295000, 'sadqa-goat': 15000, 'sadqa-cow': 7000, general: 0 };
+  var PRICES = { zakat: 0, teacher: 20000, alim: 30000, student: 9000, masjid: 0, water: 295000, 'sadqa-goat': 17000, 'sadqa-cow': 9999, general: 0 };
   var MONTHLY = { teacher: 1, alim: 1, student: 1 };
   var EN = {
     causes: {
