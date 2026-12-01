@@ -80,7 +80,7 @@ T = {
         "brief_eyebrow": "Registration", "brief_h2": ("The trust, ", "in brief."),
         "brief": """        <p><strong>Yaseen ul Quraan Welfare Trust</strong>, Reg. No. 961/2007, re-registered under section 16 of the Sindh Trusts Act 2020 by the Directorate of Industries, Sindh (Karachi) on 9 December 2022, Registration No. KAR/EAST/090/2022.</p>
         <p>Approved as a non-profit organisation under sub-clause (c) of clause (36) of section 2 of the Income Tax Ordinance 2001, read with Rules 212 and 220 of the Income Tax Rules 2002. <strong>NTN 6571109.</strong></p>
-        <p>Latest audit (2025–26): <strong>Ammar Junaid &amp; Co., Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed. Chartered accountant: Ammar Junaid.</p>
+        <p>Latest audit (2025–26): <strong>Ammar Junaid &amp; Co., Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed.</p>
         <p><a class="link-arrow" href="{{root}}about/#trustees">Meet the trustees <svg><use href="#i-arrow"/></svg></a></p>""",
         "gal_meta": "slug: gallery/\ntitle: Gallery · Masajid, Madaris, Qurbani & Tharparkar · Yaseen ul Quraan Welfare Trust\ndescription: Photographs from the field: masajid rising in Chitral, madaris, Waqf Qurbani in Chitral, Dir, Kohistan and Tharparkar and solar water wells in Tharparkar.",
         "gal_crumb": "Gallery", "gal_h1": ("From the field,", "unfiltered."),
@@ -99,7 +99,7 @@ T = {
         "brief_eyebrow": "رجسٹریشن", "brief_h2": ("ٹرسٹ، ", "مختصراً۔"),
         "brief": """        <p><strong>یٰسین القرآن ویلفیئر ٹرسٹ</strong>، رجسٹریشن نمبر 961/2007، ڈائریکٹوریٹ آف انڈسٹریز سندھ (کراچی) کی جانب سے 9 دسمبر 2022 کو سندھ ٹرسٹس ایکٹ 2020 کی دفعہ 16 کے تحت دوبارہ رجسٹرڈ، رجسٹریشن نمبر KAR/EAST/090/2022۔</p>
         <p>انکم ٹیکس آرڈیننس 2001 کی دفعہ 2 کی شق (36) کی ذیلی شق (c)، اور انکم ٹیکس رولز 2002 کے قواعد 212 اور 220 کے تحت غیر منافع بخش ادارے کے طور پر منظور شدہ۔ <strong>این ٹی این 6571109۔</strong></p>
-        <p>تازہ ترین آڈٹ (26-2025): <strong>عمار جنید اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد۔ چارٹرڈ اکاؤنٹنٹ: عمار جنید۔</p>
+        <p>تازہ ترین آڈٹ (26-2025): <strong>عمار جنید اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد۔</p>
         <p><a class="link-arrow" href="{{root}}ur/about/#trustees">ٹرسٹیز سے ملیں <svg><use href="#i-arrow"/></svg></a></p>""",
         "gal_meta": "slug: gallery/\ntitle: گیلری · مساجد، مدارس، قربانی اور تھرپارکر · یٰسین القرآن ویلفیئر ٹرسٹ\ndescription: میدانِ عمل کی تصاویر: چترال میں اٹھتی مساجد، مدارس، چترال، دیر، کوہستان اور تھرپارکر میں وقف قربانی اور تھرپارکر کے شمسی کنویں۔",
         "gal_crumb": "گیلری", "gal_h1": ("میدانِ عمل سے،", "بغیر کسی آرائش کے۔"),
