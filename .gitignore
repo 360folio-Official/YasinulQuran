@@ -9,3 +9,6 @@ _source/frames.jpg
 # local tooling
 .claude/
 __pycache__/
+
+# source files dropped into the project root (copies live in assets/)
+/*.pdf
