@@ -12,3 +12,6 @@ __pycache__/
 
 # source files dropped into the project root (copies live in assets/)
 /*.pdf
+
+# raw client photo drops (optimised copies live in assets/photos)
+/New images/

@@ -194,6 +194,8 @@ def gallery(lang):
             items.append((f[:4], key, cat, w, h))
     for n in ("thar-well", "thar-panel", "thar-village", "thar-huts"):
         items.append(("2021", n, "thar", 1600, 900))
+    for key, cat, year, w, h in json.load(open(os.path.join(HERE, "new_photos.json"))):
+        items.append((year, key, cat, w, h))
     items.sort(key=lambda x: (x[0], x[1]), reverse=True)
     out = ["""<!--
 %s
