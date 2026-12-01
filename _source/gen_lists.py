@@ -7,6 +7,11 @@ photos = json.load(open(os.path.join(HERE, "photos.json")))
 
 # (slug, English title, English sub, Urdu title, Urdu sub)
 DOCS = [
+    (("Progress &amp; activity reports", "What each year's donations delivered, reported by the trust"),
+     ("پیش رفت اور سرگرمیوں کی رپورٹس", "ہر سال کے عطیات سے کیا کام ہوا، ٹرسٹ کی رپورٹ"), [
+        ("pdf:progress-report-2026", "Progress report 2026", "Waqf Qurbani · PDF, 8 pages", "پیش رفت رپورٹ 2026", "وقف قربانی · پی ڈی ایف، 8 صفحات"),
+        ("pdf:progress-report-2025", "Progress report 2025", "Waqf Qurbani · PDF, 10 pages", "پیش رفت رپورٹ 2025", "وقف قربانی · پی ڈی ایف، 10 صفحات"),
+    ]),
     (("Audited accounts", "Independent audits by chartered accountants"),
      ("آڈٹ شدہ حسابات", "چارٹرڈ اکاؤنٹنٹس کا آزادانہ آڈٹ"), [
         ("pdf:audit-report-2025-26", "Audit report", "2025–26 · PDF, 6 pages", "آڈٹ رپورٹ", "26-2025 · پی ڈی ایف، 6 صفحات"),
@@ -52,11 +57,12 @@ DOCS = [
     ]),
     (("Endorsements (Tasdeeq)", "Letters of endorsement from scholars and madaris"),
      ("تصدیقات", "علماء اور مدارس کی جانب سے تصدیق نامے"), [
-        ("muft-gul-aziz-tasdeeq", "Mufti Gul Aziz", "Mufti-e-Azam Chitral", "مفتی گل عزیز", "مفتیٔ اعظم چترال"),
+        ("pdf:tasdeeq-mufti-gul-aziz", "Mufti Gul Aziz", "Mufti-e-Azam Chitral · PDF", "مفتی گل عزیز", "مفتیٔ اعظم چترال · پی ڈی ایف"),
+        ("pdf:tasdeeq-maulana-faiz-muhammad", "Maulana Faiz Muhammad", "Madrasa Tadrees-ul-Quran wal-Sunnah, Drosh · PDF", "مولانا فیض محمد", "مدرسہ تدریس القرآن والسنۃ، دروش · پی ڈی ایف"),
         ("tadrees-ul-quran-tasdeeq", "Tadrees-ul-Quran", "Tasdeeq", "تدریس القرآن", "تصدیق"),
-        ("manba-ul-uloom-tasdeeq", "Manba-ul-Uloom", "Tasdeeq", "منبع العلوم", "تصدیق"),
-        ("faiz-ul-uloom-kohistan-tasdeeq", "Faiz-ul-Uloom, Kohistan", "Tasdeeq", "فیض العلوم، کوہستان", "تصدیق"),
-        ("anwar-al-madinah-tasdeeq", "Anwar-al-Madinah", "Tasdeeq", "انوار المدینہ", "تصدیق"),
+        ("pdf:tasdeeq-manba-ul-uloom", "Manba-ul-Uloom", "Tasdeeq · PDF", "منبع العلوم", "تصدیق · پی ڈی ایف"),
+        ("pdf:tasdeeq-faiz-ul-uloom-kohistan", "Faiz-ul-Uloom, Kohistan", "Tasdeeq · PDF", "فیض العلوم، کوہستان", "تصدیق · پی ڈی ایف"),
+        ("pdf:tasdeeq-anwar-al-madinah", "Anwar-al-Madinah", "Tasdeeq · PDF", "انوار المدینہ", "تصدیق · پی ڈی ایف"),
     ]),
 ]
 

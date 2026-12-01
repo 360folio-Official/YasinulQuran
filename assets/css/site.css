@@ -701,3 +701,18 @@ figure{margin-inline:0}
 [lang="ur"] .wordmark{padding-block:.15em .45em;margin-block-end:12px;line-height:1.5;background:linear-gradient(180deg,rgba(243,234,215,.5),rgba(243,234,215,.12) 95%);-webkit-background-clip:text;background-clip:text}
 
 .doc .badge{position:absolute;inset-block-start:10px;inset-inline-end:10px;height:24px;padding-inline:9px;border-radius:999px;display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.08em;background:#b3261e;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+
+/* ---------- reported results (Qurbani) ---------- */
+.results{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.result{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start}
+.result__doc{position:relative;display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 18px 40px -20px rgba(0,0,0,.7);transition:transform .4s var(--ease)}
+.result__doc:hover{transform:translateY(-4px) rotate(-1deg)}
+.result__doc img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.result__body{display:flex;flex-direction:column;gap:12px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kv div{padding:12px 14px;border-radius:14px;background:rgba(243,234,215,.04);border:1px solid var(--line)}
+.kv b{display:block;font-family:"Fraunces",ui-serif,serif;font-weight:400;font-size:20px;letter-spacing:-.01em;line-height:1.2}
+.kv span{display:block;font-size:12.5px;color:var(--fg-60);line-height:1.45;margin-block-start:4px}
+.result p{margin:0;font-size:14px;color:var(--fg-60);line-height:1.6}
+@media (max-width:1100px){.results{grid-template-columns:1fr}}
+@media (max-width:640px){.result{grid-template-columns:1fr}.result__doc{max-width:160px}.kv{grid-template-columns:1fr}}
