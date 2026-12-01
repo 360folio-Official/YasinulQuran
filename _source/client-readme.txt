@@ -19,12 +19,30 @@ WHAT TO REVIEW
 - Donation: choose a cause and an amount, then "Send pledge on WhatsApp".
 - Transparency: every audit, certificate and tax document.
 - Qurbani: prices and the 15-year Qurbani chart.
-- Ramadan course (NEW): Dawra-e-Tafseer and I'tikaf. Linked from the
-  homepage banner, the "Our work" menu and the footer.
-- Careers (NEW): the Videographer / Social Media job. Linked from the
-  footer and the mobile menu.
+- Ramadan course: Dawra-e-Tafseer and I'tikaf.
+- Careers: the Videographer / Social Media job.
 - Please check all names, numbers, prices, bank details, Quran and
   hadith wording in BOTH languages, and send corrections by page.
+
+CHANGED IN THIS VERSION
+- Name is now "Yaseen ul Quraan Welfare Trust" everywhere.
+- Home: NEW Dar-ul-Ifta section just below the opening animation:
+  the poster, a WhatsApp button for questions (0300-2838337) and the
+  40-day salah programme registration form (PDF).
+- About: updated trustees and members (Mufti Akhter Hussain as
+  Mohtamim and Sharia Advisor, new Vice President, new members,
+  Ahmed s/o Hamid Ahmed as Tax Consultant, Ammar Junaid & Co. as
+  auditor).
+- Transparency: 2025 and 2026 progress reports, 2025-26 audit report,
+  2026-27 tax exemption, 2026 income tax return and new endorsement
+  letters (PDFs open in a new tab).
+- Masajid: 244 masajid as of June 2026.
+- Qurbani: figures from the 2025 and 2026 reports (5,096 shares in
+  2026); sacrifices in Chitral, Dir, Kohistan and Tharparkar; booking
+  WhatsApp 0342-2211551.
+- Donation: Sadqa goat Rs 17,000 and Sadqa cow share Rs 9,999.
+- Gallery: 35 new photos; Tharparkar now shows the new well-drilling
+  photos and 3 videos.
 
 NOTES
 - This is a preview copy. The live version will have clean web
