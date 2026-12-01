@@ -1,4 +1,4 @@
-# Yasin-ul-Quran Welfare Trust: static site
+# Yaseen ul Quraan Welfare Trust: static site
 
 A plain HTML/CSS/JS rebuild of yasinulquran.com. GSAP (scroll and entrances), Lenis (smooth scroll) and Three.js (the gold particle emblem) all load from CDNs. There is no framework and nothing to install in order to run it.
 

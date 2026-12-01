@@ -60,16 +60,16 @@ DOCS = [
 T = {
     "en": {
         "home": "Home", "prefix": "",
-        "rep_meta": "slug: reports/\ntitle: Transparency · Audits, Registration & Tax Exemption · Yasin-ul-Quran Welfare Trust\ndescription: Read every audit report (2019–2025), our Sindh Charity Commission and PCP certificates, trust deeds, tax exemption orders and endorsements. Yasin-ul-Quran Welfare Trust, NTN 6571109.",
+        "rep_meta": "slug: reports/\ntitle: Transparency · Audits, Registration & Tax Exemption · Yaseen ul Quraan Welfare Trust\ndescription: Read every audit report (2019–2025), our Sindh Charity Commission and PCP certificates, trust deeds, tax exemption orders and endorsements. Yaseen ul Quraan Welfare Trust, NTN 6571109.",
         "rep_crumb": "Transparency", "rep_h1": ("Every rupee,", "on the record."),
         "rep_lede": "Founded in 1998 and registered in 2007 to provide free Islamic education and help every citizen of Pakistan. Here is everything we hold: audits, registrations, tax approvals and endorsements, published in full.",
         "rep_aside": ("Documents", "published on this page"), "all": "All", "filter_docs": "Filter documents",
         "brief_eyebrow": "Registration", "brief_h2": ("The trust, ", "in brief."),
-        "brief": """        <p><strong>Yaseen-ul-Qur’aan Welfare Trust</strong>, Reg. No. 961/2007, re-registered under section 16 of the Sindh Trusts Act 2020 by the Directorate of Industries, Sindh (Karachi) on 9 December 2022, Registration No. KAR/EAST/090/2022.</p>
+        "brief": """        <p><strong>Yaseen ul Quraan Welfare Trust</strong>, Reg. No. 961/2007, re-registered under section 16 of the Sindh Trusts Act 2020 by the Directorate of Industries, Sindh (Karachi) on 9 December 2022, Registration No. KAR/EAST/090/2022.</p>
         <p>Approved as a non-profit organisation under sub-clause (c) of clause (36) of section 2 of the Income Tax Ordinance 2001, read with Rules 212 and 220 of the Income Tax Rules 2002. <strong>NTN 6571109.</strong></p>
-        <p>Auditor: <strong>Aftab &amp; Company, Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed, Chartered Accountant.</p>
+        <p>Auditor: <strong>Aftab &amp; Company, Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed. Chartered accountant: Ammar Junaid.</p>
         <p><a class="link-arrow" href="{{root}}about/#trustees">Meet the trustees <svg><use href="#i-arrow"/></svg></a></p>""",
-        "gal_meta": "slug: gallery/\ntitle: Gallery · Masajid, Madaris, Qurbani & Tharparkar · Yasin-ul-Quran Welfare Trust\ndescription: Photographs from the field: masajid rising in Chitral, madaris, Waqf Qurbani across nine regions and solar water wells in Tharparkar.",
+        "gal_meta": "slug: gallery/\ntitle: Gallery · Masajid, Madaris, Qurbani & Tharparkar · Yaseen ul Quraan Welfare Trust\ndescription: Photographs from the field: masajid rising in Chitral, madaris, Waqf Qurbani across nine regions and solar water wells in Tharparkar.",
         "gal_crumb": "Gallery", "gal_h1": ("From the field,", "unfiltered."),
         "gal_lede": "Taken by our volunteers and teams on the ground, from 2020 to today.",
         "gal_aside": ("Photographs", "and counting"), "filter_photos": "Filter photos",
@@ -86,7 +86,7 @@ T = {
         "brief_eyebrow": "رجسٹریشن", "brief_h2": ("ٹرسٹ، ", "مختصراً۔"),
         "brief": """        <p><strong>یٰسین القرآن ویلفیئر ٹرسٹ</strong>، رجسٹریشن نمبر 961/2007، ڈائریکٹوریٹ آف انڈسٹریز سندھ (کراچی) کی جانب سے 9 دسمبر 2022 کو سندھ ٹرسٹس ایکٹ 2020 کی دفعہ 16 کے تحت دوبارہ رجسٹرڈ، رجسٹریشن نمبر KAR/EAST/090/2022۔</p>
         <p>انکم ٹیکس آرڈیننس 2001 کی دفعہ 2 کی شق (36) کی ذیلی شق (c)، اور انکم ٹیکس رولز 2002 کے قواعد 212 اور 220 کے تحت غیر منافع بخش ادارے کے طور پر منظور شدہ۔ <strong>این ٹی این 6571109۔</strong></p>
-        <p>آڈیٹر: <strong>آفتاب اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد، چارٹرڈ اکاؤنٹنٹ۔</p>
+        <p>آڈیٹر: <strong>آفتاب اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد۔ چارٹرڈ اکاؤنٹنٹ: عمار جنید۔</p>
         <p><a class="link-arrow" href="{{root}}ur/about/#trustees">ٹرسٹیز سے ملیں <svg><use href="#i-arrow"/></svg></a></p>""",
         "gal_meta": "slug: gallery/\ntitle: گیلری · مساجد، مدارس، قربانی اور تھرپارکر · یٰسین القرآن ویلفیئر ٹرسٹ\ndescription: میدانِ عمل کی تصاویر: چترال میں اٹھتی مساجد، مدارس، نو مقامات پر وقف قربانی اور تھرپارکر کے شمسی کنویں۔",
         "gal_crumb": "گیلری", "gal_h1": ("میدانِ عمل سے،", "بغیر کسی آرائش کے۔"),

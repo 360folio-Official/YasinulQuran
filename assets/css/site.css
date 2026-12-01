@@ -258,7 +258,7 @@ main{position:relative;z-index:1}
 .socials a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);transition:.25s}
 .socials a:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .socials svg{width:18px;height:18px}
-.wordmark{font-family:var(--f-display);font-weight:300;font-size:clamp(48px,11.5vw,184px);line-height:.85;letter-spacing:-.055em;margin:clamp(64px,8vw,110px) 0 28px;
+.wordmark{font-family:var(--f-display);font-weight:300;font-size:clamp(40px,9.6vw,156px);line-height:.85;letter-spacing:-.055em;margin:clamp(64px,8vw,110px) 0 28px;
   color:transparent;background:linear-gradient(180deg,rgba(243,234,215,.5),rgba(243,234,215,.04) 90%);-webkit-background-clip:text;background-clip:text;white-space:nowrap}
 .footer__legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-block-start:24px;border-block-start:1px solid var(--line);font-size:12.5px;color:var(--fg-40)}
 .footer__legal a:hover{color:var(--gold)}

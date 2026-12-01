@@ -1,4 +1,4 @@
-/* Yasin-ul-Quran Welfare Trust · shared behaviour (classic script, no build step) */
+/* Yaseen ul Quraan Welfare Trust · shared behaviour (classic script, no build step) */
 (function () {
   'use strict';
   var d = document, root = d.documentElement;
