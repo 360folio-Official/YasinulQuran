@@ -7,8 +7,9 @@ photos = json.load(open(os.path.join(HERE, "photos.json")))
 
 # (slug, English title, English sub, Urdu title, Urdu sub)
 DOCS = [
-    (("Audited accounts", "Independent audits by Aftab &amp; Company, Chartered Accountants"),
-     ("آڈٹ شدہ حسابات", "آفتاب اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس کا آزادانہ آڈٹ"), [
+    (("Audited accounts", "Independent audits by chartered accountants"),
+     ("آڈٹ شدہ حسابات", "چارٹرڈ اکاؤنٹنٹس کا آزادانہ آڈٹ"), [
+        ("pdf:audit-report-2025-26", "Audit report", "2025–26 · PDF, 6 pages", "آڈٹ رپورٹ", "26-2025 · پی ڈی ایف، 6 صفحات"),
         ("audit-report-2024-25-1-page-0001", "Audit report", "2024–25", "آڈٹ رپورٹ", "25-2024"),
         ("audit-report-2023-24-001", "Audit report", "2023–24", "آڈٹ رپورٹ", "24-2023"),
         ("image-000", "Audit report", "2022–23", "آڈٹ رپورٹ", "23-2022"),
@@ -35,6 +36,7 @@ DOCS = [
     ]),
     (("Tax status", "Non-profit approval under clause 36(c), NTN 6571109"),
      ("ٹیکس کی حیثیت", "شق 36(c) کے تحت غیر منافع بخش منظوری، این ٹی این 6571109"), [
+        ("pdf:tax-exemption-2026-27", "Tax exemption", "2026–27 · PDF", "ٹیکس استثنیٰ", "27-2026 · پی ڈی ایف"),
         ("tax-examption-of-2025-26-page-0001", "Tax exemption", "2025–26", "ٹیکس استثنیٰ", "26-2025"),
         ("tax-exemption-2022-2023", "Tax exemption", "2022–23", "ٹیکس استثنیٰ", "23-2022"),
         ("tax-exemption-2021-22", "Tax exemption", "2021–22", "ٹیکس استثنیٰ", "22-2021"),
@@ -42,6 +44,7 @@ DOCS = [
         ("120-order-2021-2022", "Section 120 order", "2021–22", "دفعہ 120 آرڈر", "22-2021"),
         ("120-order-2020-21", "Section 120 order", "2020–21", "دفعہ 120 آرڈر", "21-2020"),
         ("order6571109-01", "Section 120 order", "2019–20", "دفعہ 120 آرڈر", "20-2019"),
+        ("pdf:tax-return-2026", "Income tax return", "Tax year 2026 · PDF, 4 pages", "انکم ٹیکس ریٹرن", "ٹیکس سال 2026 · پی ڈی ایف، 4 صفحات"),
         ("tax-return-of-2023-24-order6571109-1-page-0001", "Final tax return", "2023–24", "حتمی ٹیکس ریٹرن", "24-2023"),
         ("tax-return-2024", "Final tax return", "2023–24", "حتمی ٹیکس ریٹرن", "24-2023"),
         ("2024-01-28-15-39-pdfcandy-com", "Final tax return", "2022–23", "حتمی ٹیکس ریٹرن", "23-2022"),
@@ -67,7 +70,7 @@ T = {
         "brief_eyebrow": "Registration", "brief_h2": ("The trust, ", "in brief."),
         "brief": """        <p><strong>Yaseen ul Quraan Welfare Trust</strong>, Reg. No. 961/2007, re-registered under section 16 of the Sindh Trusts Act 2020 by the Directorate of Industries, Sindh (Karachi) on 9 December 2022, Registration No. KAR/EAST/090/2022.</p>
         <p>Approved as a non-profit organisation under sub-clause (c) of clause (36) of section 2 of the Income Tax Ordinance 2001, read with Rules 212 and 220 of the Income Tax Rules 2002. <strong>NTN 6571109.</strong></p>
-        <p>Auditor: <strong>Aftab &amp; Company, Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed. Chartered accountant: Ammar Junaid.</p>
+        <p>Latest audit (2025–26): <strong>Ammar Junaid &amp; Co., Chartered Accountants</strong>. Tax consultant: Ahmed s/o Hamid Ahmed. Chartered accountant: Ammar Junaid.</p>
         <p><a class="link-arrow" href="{{root}}about/#trustees">Meet the trustees <svg><use href="#i-arrow"/></svg></a></p>""",
         "gal_meta": "slug: gallery/\ntitle: Gallery · Masajid, Madaris, Qurbani & Tharparkar · Yaseen ul Quraan Welfare Trust\ndescription: Photographs from the field: masajid rising in Chitral, madaris, Waqf Qurbani across nine regions and solar water wells in Tharparkar.",
         "gal_crumb": "Gallery", "gal_h1": ("From the field,", "unfiltered."),
@@ -86,7 +89,7 @@ T = {
         "brief_eyebrow": "رجسٹریشن", "brief_h2": ("ٹرسٹ، ", "مختصراً۔"),
         "brief": """        <p><strong>یٰسین القرآن ویلفیئر ٹرسٹ</strong>، رجسٹریشن نمبر 961/2007، ڈائریکٹوریٹ آف انڈسٹریز سندھ (کراچی) کی جانب سے 9 دسمبر 2022 کو سندھ ٹرسٹس ایکٹ 2020 کی دفعہ 16 کے تحت دوبارہ رجسٹرڈ، رجسٹریشن نمبر KAR/EAST/090/2022۔</p>
         <p>انکم ٹیکس آرڈیننس 2001 کی دفعہ 2 کی شق (36) کی ذیلی شق (c)، اور انکم ٹیکس رولز 2002 کے قواعد 212 اور 220 کے تحت غیر منافع بخش ادارے کے طور پر منظور شدہ۔ <strong>این ٹی این 6571109۔</strong></p>
-        <p>آڈیٹر: <strong>آفتاب اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد۔ چارٹرڈ اکاؤنٹنٹ: عمار جنید۔</p>
+        <p>تازہ ترین آڈٹ (26-2025): <strong>عمار جنید اینڈ کمپنی، چارٹرڈ اکاؤنٹنٹس</strong>۔ ٹیکس مشیر: احمد ولد حامد احمد۔ چارٹرڈ اکاؤنٹنٹ: عمار جنید۔</p>
         <p><a class="link-arrow" href="{{root}}ur/about/#trustees">ٹرسٹیز سے ملیں <svg><use href="#i-arrow"/></svg></a></p>""",
         "gal_meta": "slug: gallery/\ntitle: گیلری · مساجد، مدارس، قربانی اور تھرپارکر · یٰسین القرآن ویلفیئر ٹرسٹ\ndescription: میدانِ عمل کی تصاویر: چترال میں اٹھتی مساجد، مدارس، نو مقامات پر وقف قربانی اور تھرپارکر کے شمسی کنویں۔",
         "gal_crumb": "گیلری", "gal_h1": ("میدانِ عمل سے،", "بغیر کسی آرائش کے۔"),
@@ -100,6 +103,12 @@ T = {
 
 
 def doc_card(slug, title, sub):
+    if slug.startswith("pdf:"):
+        s = slug[4:]
+        cap = "%s · %s" % (title, sub)
+        return ('<a class="doc doc--pdf" href="{{root}}assets/docs/pdf/%s.pdf" target="_blank" rel="noopener" data-reveal>'
+                '<img src="{{root}}assets/docs/t/%s.webp" alt="%s" loading="lazy"><span class="badge">PDF</span>'
+                '<figcaption>%s<small>%s</small></figcaption></a>' % (s, s, cap, title, sub))
     if slug.startswith("@"):
         full, thumb = "{{root}}assets/photos/%s.webp" % slug[1:], "{{root}}assets/photos/t/%s.webp" % slug[1:]
     else:
