@@ -92,6 +92,8 @@ def build():
                 "title_q": quote(meta.get("title", "")),
                 "canonical_q": quote(SITE + slug, safe=""),
                 "today": datetime.date.today().isoformat(),
+                "ifta_wa_en": quote("Assalam o Alaikum. I have a Shariah question for Dar-ul-Ifta Yaseen ul Quraan:"),
+                "ifta_wa_ur": quote("السلام علیکم! دارالافتاء یاسین القرآن سے میرا شرعی سوال یہ ہے:"),
                 "ramadan_wa_en": quote("Assalam o Alaikum. I would like admission in the Ramadan Dawra-e-Tafseer-ul-Quran / I'tikaf course at Masjid-e-Ibrahim. Please share the details."),
                 "ramadan_wa_ur": quote("السلام علیکم! میں مسجدِ ابراہیم میں رمضان المبارک کے دورۂ تفسیرِ قرآن / اعتکاف کورس میں داخلہ لینا چاہتا/چاہتی ہوں۔ براہِ کرم تفصیلات بتا دیں۔"),
                 "job_wa_en": quote("Assalam o Alaikum. I am applying for the Videographer cum Video Editor + Social Media Marketing Expert position. My CV and portfolio are attached."),

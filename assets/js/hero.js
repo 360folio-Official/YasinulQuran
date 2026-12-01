@@ -153,10 +153,11 @@
 
     // dissolve into a starfield while the statement is read, re-gather for the causes.
     // Scroll writes targets; the render loop eases toward them, so it never fights the intro tween.
-    var statement = document.querySelector('.statement');
+    var statement = document.querySelector('.ifta') || document.querySelector('.statement');
     var causes = document.querySelector('.causes');
     if (statement && causes && !reduce) {
-      ST.create({ trigger: statement, start: 'top 90%', end: 'center 45%', onUpdate: function (s) { scatter.a = s.progress; } });
+      var isIfta = statement.classList.contains('ifta');
+      ST.create({ trigger: statement, start: isIfta ? 'top bottom' : 'top 90%', end: isIfta ? 'top 30%' : 'center 45%', onUpdate: function (s) { scatter.a = s.progress; } });
       ST.create({ trigger: causes, start: 'top 55%', end: 'top -5%', onUpdate: function (s) { scatter.b = s.progress; } });
     }
     var rail = document.querySelector('.progress-rail');

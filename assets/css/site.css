@@ -718,3 +718,29 @@ figure{margin-inline:0}
 .result p{margin:0;font-size:14px;color:var(--fg-60);line-height:1.6}
 @media (max-width:1100px){.results{grid-template-columns:1fr}}
 @media (max-width:640px){.result{grid-template-columns:1fr}.result__doc{max-width:160px}.kv{grid-template-columns:1fr}}
+
+/* ---------- Dar-ul-Ifta (home) ---------- */
+.ifta{position:relative;z-index:2;padding-block:clamp(64px,9vw,128px)}
+.ifta__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ifta__poster{display:block;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.75);cursor:zoom-in;max-width:460px;justify-self:center;width:100%}
+.ifta__poster img{display:block;width:100%;height:auto;transition:transform .9s var(--ease)}
+.ifta__poster:hover img{transform:scale(1.03)}
+.ifta__copy{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.ifta__copy .h2{margin:0}
+.ifta__copy .lede b{color:var(--gold-soft);font-weight:600}
+.ifta__topics{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;width:100%;max-width:560px}
+.ifta__topics li{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--fg-80)}
+.ifta__topics svg{width:20px;height:20px;flex:none;color:var(--gold)}
+.ifta__form{position:relative;display:flex;gap:16px;align-items:flex-start;padding:18px 20px;padding-inline-end:64px;border-radius:20px;max-width:560px;transition:border-color .3s,transform .3s var(--ease)}
+.ifta__form:hover{border-color:var(--gold);transform:translateY(-2px)}
+.ifta__form .ico{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(217,178,106,.12);color:var(--gold)}
+.ifta__form .ico svg{width:20px;height:20px}
+.ifta__form b{display:block;font-size:16px;margin-block-end:4px}
+.ifta__form small{display:block;font-size:13.5px;line-height:1.55;color:var(--fg-60,rgba(255,255,255,.6))}
+.ifta__form .doc-badge{position:absolute;inset-block-start:16px;inset-inline-end:16px;font-style:normal;height:24px;padding-inline:9px;border-radius:999px;display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.08em;background:#b3261e;color:#fff}
+[dir="rtl"] .ifta__form b{font-size:17px}
+@media (max-width:860px){
+  .ifta__grid{grid-template-columns:1fr}
+  .ifta__poster{max-width:380px}
+}
+@media (max-width:520px){ .ifta__topics{grid-template-columns:1fr} }
