@@ -439,6 +439,8 @@ main{position:relative;z-index:1}
 .masonry img{width:100%;height:auto;transition:transform .9s var(--ease)}
 .masonry figure:hover img{transform:scale(1.04)}
 .masonry figure[hidden]{display:none}
+.masonry figure.mvid{cursor:auto;background:#000}
+.masonry .mvid video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
 .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .vcard{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/12;background:var(--ink-3);border:1px solid var(--line)}
 .vcard video{width:100%;height:100%;object-fit:cover}

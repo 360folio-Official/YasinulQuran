@@ -183,7 +183,6 @@ CATS = {
     "masajid": [0, 2, 3, 4, 5, 14, 19, 20, 21, 22, 23, 24, 28],
     "madaris": [1, 16, 18, 25, 26, 27, 35],
     "qurbani": [6, 7, 8, 9, 10, 11, 13, 32, 38, 41, 42, 43, 44, 46, 47, 51, 53, 59, 61, 64, 65, 66, 73, 74],
-    "thar": [68, 69],
     "recognition": [29, 31, 33, 34, 36, 37],
 }
 
@@ -196,8 +195,8 @@ def gallery(lang):
             key = "p%02d" % i
             f, (w, h) = photos[key]
             items.append((f[:4], key, cat, w, h))
-    for n in ("thar-well", "thar-panel", "thar-village", "thar-huts"):
-        items.append(("2021", n, "thar", 1600, 900))
+    for n, w, h in (("thar-n1", 1280, 960), ("thar-n2", 1280, 960), ("thar-n3", 1280, 960), ("thar-n4", 1280, 960), ("thar-n5", 720, 1280)):
+        items.append(("2025", n, "thar", w, h))
     for key, cat, year, w, h in json.load(open(os.path.join(HERE, "new_photos.json"))):
         items.append((year, key, cat, w, h))
     items.sort(key=lambda x: (x[0], x[1]), reverse=True)
@@ -226,6 +225,9 @@ image: assets/photos/p02.webp
     for k, v in L.items():
         out.append('      <button type="button" data-filter="%s" aria-pressed="false">%s</button>' % (k, v))
     out.append('    </div>\n    <div class="masonry" id="wall">')
+    for v in ("thar-v1", "thar-v2", "thar-v3"):
+        cap = "%s · %s" % (L["thar"], {"en": "Video", "ur": "ویڈیو"}[lang])
+        out.append('      <figure class="mvid" data-tags="thar"><video controls preload="none" playsinline poster="{{root}}assets/video/%s.webp" aria-label="%s" width="640" height="360"><source src="{{root}}assets/video/%s.mp4" type="video/mp4"></video></figure>' % (v, cap, v))
     for year, key, cat, w, h in items:
         cap = "%s · %s" % (L[cat].replace("&amp;", "&"), year)
         tw = 640 if w >= h else int(640 * w / h)
